@@ -1,6 +1,5 @@
 from __future__ import annotations
 import sqlite3
-from numpy import source
 
 banco = sqlite3.connect('primeiroTeste.db')
 cursor = banco.cursor()
